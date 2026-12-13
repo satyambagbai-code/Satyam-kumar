@@ -1,0 +1,6 @@
+{
+  "name": "Apex Auto Wheels — Honda, TVS & Hero Showroom",
+  "description": "Authorized multi-brand two-wheeler showroom for Honda, TVS, and Hero motorcycles and scooters with verified ex-showroom pricing, finance offers, service booking, and owner management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

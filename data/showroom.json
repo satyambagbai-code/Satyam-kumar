@@ -1,0 +1,634 @@
+{
+  "shopInfo": {
+    "name": "Shree Shyam Motors",
+    "legalName": "Shree Shyam Motors",
+    "address": "Main Todapur Road, Inderpuri",
+    "cityPin": "New Delhi 110012",
+    "phone": "+91 98114 27500",
+    "whatsappNumber": "919811427500",
+    "email": "sales@shreeshyammotors.in",
+    "openingHoursWeekday": "Mon – Sat: 9:30 AM – 8:00 PM",
+    "openingHoursSunday": "Sunday: 10:30 AM – 6:00 PM",
+    "coordinates": {
+      "lat": 28.6267,
+      "lng": 77.1471
+    },
+    "gstVerifiedNote": "Authorized Multi-Brand Sales, Finance & Service Hub · Delhi RTO Verified Pricing"
+  },
+  "vehicles": [
+    {
+      "id": "honda-activa-6g",
+      "brand": "Honda",
+      "name": "Activa 6G",
+      "category": "Scooter",
+      "tagline": "India’s benchmark family scooter with silent ACG start and eSP fuel efficiency.",
+      "exShowroomPrice": 78684,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": true,
+      "inStock": true,
+      "photos": [
+        "/src/assets/images/honda_activa_scooter_1797105287125.jpg"
+      ],
+      "silhouette": "scooter",
+      "colors": [
+        {
+          "name": "Pearl Precious White",
+          "hex": "#F4F4F5"
+        },
+        {
+          "name": "Matte Axis Grey",
+          "hex": "#52525B"
+        },
+        {
+          "name": "Rebel Red Metallic",
+          "hex": "#B91C1C"
+        },
+        {
+          "name": "Decent Blue",
+          "hex": "#1D4ED8"
+        }
+      ],
+      "variants": [
+        {
+          "name": "STD (Drum)",
+          "exShowroomPrice": 78684,
+          "braking": "CBS Drum"
+        },
+        {
+          "name": "DLX (LED)",
+          "exShowroomPrice": 81184,
+          "braking": "CBS Drum"
+        },
+        {
+          "name": "H-Smart (Keyless)",
+          "exShowroomPrice": 84684,
+          "braking": "CBS Alloy"
+        }
+      ],
+      "specs": {
+        "engineCc": "109.51 cc",
+        "maxPower": "7.84 PS @ 8000 rpm",
+        "mileage": "50 kmpl (ARAI)",
+        "transmission": "V-Matic Automatic",
+        "fuelCapacity": "5.3 L",
+        "kerbWeight": "106 kg"
+      },
+      "highlights": [
+        "Silent Start with ACG motor",
+        "External dual-lid fuel fill",
+        "Smart Key anti-theft immobilization (H-Smart)",
+        "Telescopic front suspension"
+      ]
+    },
+    {
+      "id": "honda-shine-125",
+      "brand": "Honda",
+      "name": "Shine 125",
+      "category": "Bike",
+      "tagline": "Refined 125cc 5-speed commuter engineered for effortless highway and city rides.",
+      "exShowroomPrice": 83251,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": true,
+      "inStock": true,
+      "photos": [
+        "/src/assets/images/honda_shine_commuter_1797105289355.jpg"
+      ],
+      "silhouette": "commuter",
+      "colors": [
+        {
+          "name": "Black & Crimson",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Rebel Red Metallic",
+          "hex": "#B91C1C"
+        },
+        {
+          "name": "Geny Grey Metallic",
+          "hex": "#64748B"
+        },
+        {
+          "name": "Matte Sangria Red",
+          "hex": "#881337"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Drum (CBS)",
+          "exShowroomPrice": 83251,
+          "braking": "130mm Drum CBS"
+        },
+        {
+          "name": "Disc (240mm Front)",
+          "exShowroomPrice": 87251,
+          "braking": "240mm Disc CBS"
+        }
+      ],
+      "specs": {
+        "engineCc": "123.94 cc",
+        "maxPower": "10.74 PS @ 7500 rpm",
+        "mileage": "55 kmpl (ARAI)",
+        "transmission": "5-Speed Manual",
+        "fuelCapacity": "10.5 L",
+        "kerbWeight": "113 kg"
+      },
+      "highlights": [
+        "eSP PGM-FI smooth fuel injection",
+        "5-speed gearbox for relaxed cruising",
+        "5-step adjustable rear hydraulic shock",
+        "DC headlamp with integrated pass switch"
+      ]
+    },
+    {
+      "id": "tvs-apache-rtr-160-4v",
+      "brand": "TVS",
+      "name": "Apache RTR 160 4V",
+      "category": "Bike",
+      "tagline": "Race-bred 4-valve streetfighter with ride modes and SmartXonnect telemetry.",
+      "exShowroomPrice": 124870,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": true,
+      "inStock": true,
+      "photos": [
+        "/src/assets/images/tvs_apache_sport_1797105287445.jpg"
+      ],
+      "silhouette": "sport",
+      "colors": [
+        {
+          "name": "Racing Red",
+          "hex": "#DC2626"
+        },
+        {
+          "name": "Knight Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Metallic Blue",
+          "hex": "#1E40AF"
+        },
+        {
+          "name": "Lightning Blue",
+          "hex": "#2563EB"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Single Disc ABS",
+          "exShowroomPrice": 124870,
+          "braking": "Single Channel ABS"
+        },
+        {
+          "name": "Dual Disc Special Edition",
+          "exShowroomPrice": 132670,
+          "braking": "Dual Channel ABS"
+        },
+        {
+          "name": "USD Fork SmartXonnect",
+          "exShowroomPrice": 139990,
+          "braking": "Dual Channel ABS"
+        }
+      ],
+      "specs": {
+        "engineCc": "159.7 cc Oil-Cooled",
+        "maxPower": "17.55 PS @ 9250 rpm",
+        "mileage": "45 kmpl (Owner Avg)",
+        "transmission": "5-Speed Manual",
+        "fuelCapacity": "12 L",
+        "kerbWeight": "146 kg"
+      },
+      "highlights": [
+        "Sport, Urban & Rain ride modes",
+        "Glide Through Technology (GTT) for traffic",
+        "Turn-by-turn Bluetooth navigation cluster",
+        "Signature LED DRL headlamp"
+      ]
+    },
+    {
+      "id": "tvs-jupiter-125",
+      "brand": "TVS",
+      "name": "Jupiter 125",
+      "category": "Scooter",
+      "tagline": "Segment-leading 33L under-seat storage for two helmets and plush family comfort.",
+      "exShowroomPrice": 87355,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": true,
+      "inStock": true,
+      "photos": [
+        "/src/assets/images/tvs_jupiter_scooter_1797105289081.jpg"
+      ],
+      "silhouette": "scooter",
+      "colors": [
+        {
+          "name": "Titanium Bronze",
+          "hex": "#785A40"
+        },
+        {
+          "name": "Dawn Orange",
+          "hex": "#EA580C"
+        },
+        {
+          "name": "IndiBlue",
+          "hex": "#1D4ED8"
+        },
+        {
+          "name": "Pristine White",
+          "hex": "#F4F4F5"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Drum Alloy",
+          "exShowroomPrice": 87355,
+          "braking": "Synchronized Braking"
+        },
+        {
+          "name": "Disc (220mm)",
+          "exShowroomPrice": 91255,
+          "braking": "Front Disc SBT"
+        },
+        {
+          "name": "SmartXonnect TFT",
+          "exShowroomPrice": 96855,
+          "braking": "Front Disc SBT"
+        }
+      ],
+      "specs": {
+        "engineCc": "124.8 cc",
+        "maxPower": "8.15 PS @ 6500 rpm",
+        "mileage": "52 kmpl (ARAI)",
+        "transmission": "CVT Automatic",
+        "fuelCapacity": "5.1 L (Floorboard)",
+        "kerbWeight": "108 kg"
+      },
+      "highlights": [
+        "33L under-seat boot fits 2 half-face helmets",
+        "Front fuel filler with floorboard tank",
+        "MetalMax durable body panels",
+        "Longest-in-class dual-tone seat"
+      ]
+    },
+    {
+      "id": "hero-splendor-plus-xtec",
+      "brand": "Hero",
+      "name": "Splendor+ XTEC",
+      "category": "Bike",
+      "tagline": "Legendary 100cc mileage icon upgraded with digital console and i3S idle stop-start.",
+      "exShowroomPrice": 81001,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": true,
+      "inStock": true,
+      "photos": [
+        "/src/assets/images/hero_splendor_commuter_1797105289073.jpg"
+      ],
+      "silhouette": "commuter",
+      "colors": [
+        {
+          "name": "Sparkling Beta Silver",
+          "hex": "#A1A1AA"
+        },
+        {
+          "name": "Canvas Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Tornado Grey",
+          "hex": "#52525B"
+        },
+        {
+          "name": "Pearl Fadeless White",
+          "hex": "#E4E4E7"
+        }
+      ],
+      "variants": [
+        {
+          "name": "XTEC Drum i3S",
+          "exShowroomPrice": 81001,
+          "braking": "IBS Drum"
+        },
+        {
+          "name": "XTEC 2.0 LED",
+          "exShowroomPrice": 83461,
+          "braking": "IBS Drum"
+        }
+      ],
+      "specs": {
+        "engineCc": "97.2 cc",
+        "maxPower": "8.02 PS @ 8000 rpm",
+        "mileage": "68 kmpl (ARAI)",
+        "transmission": "4-Speed Manual",
+        "fuelCapacity": "9.8 L",
+        "kerbWeight": "112 kg"
+      },
+      "highlights": [
+        "Full digital LCD meter with call & SMS alerts",
+        "i3S idle stop-start fuel saver",
+        "Side-stand engine cut-off safety",
+        "Built-in USB mobile charger"
+      ]
+    },
+    {
+      "id": "tvs-raider-125",
+      "brand": "TVS",
+      "name": "Raider 125",
+      "category": "Bike",
+      "tagline": "Sporty 125cc commuter with reverse-LCD console, under-seat utility box, and peppy acceleration.",
+      "exShowroomPrice": 95219,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": false,
+      "inStock": true,
+      "photos": [],
+      "silhouette": "sport",
+      "colors": [
+        {
+          "name": "Fiery Yellow",
+          "hex": "#EAB308"
+        },
+        {
+          "name": "Striking Red",
+          "hex": "#DC2626"
+        },
+        {
+          "name": "Wicked Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Forza Blue",
+          "hex": "#2563EB"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Single Seat Disc",
+          "exShowroomPrice": 95219,
+          "braking": "240mm Petal Disc SBT"
+        },
+        {
+          "name": "Split Seat iGO",
+          "exShowroomPrice": 99850,
+          "braking": "240mm Petal Disc SBT"
+        },
+        {
+          "name": "SX SmartXonnect TFT",
+          "exShowroomPrice": 104330,
+          "braking": "240mm Petal Disc SBT"
+        }
+      ],
+      "specs": {
+        "engineCc": "124.8 cc 3-Valve",
+        "maxPower": "11.38 PS @ 7500 rpm",
+        "mileage": "56 kmpl (ARAI)",
+        "transmission": "5-Speed Manual",
+        "fuelCapacity": "10 L",
+        "kerbWeight": "123 kg"
+      },
+      "highlights": [
+        "0–60 km/h in 5.9 seconds",
+        "Eco & Power riding modes",
+        "Gas-charged 5-step monoshock",
+        "Under-seat storage compartment"
+      ]
+    },
+    {
+      "id": "hero-hf-deluxe",
+      "brand": "Hero",
+      "name": "HF Deluxe",
+      "category": "Bike",
+      "tagline": "High-efficiency everyday commuter built for low running costs and rugged reliability.",
+      "exShowroomPrice": 66408,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": false,
+      "inStock": true,
+      "photos": [],
+      "silhouette": "commuter",
+      "colors": [
+        {
+          "name": "Nexus Blue",
+          "hex": "#1D4ED8"
+        },
+        {
+          "name": "Candy Blazing Red",
+          "hex": "#B91C1C"
+        },
+        {
+          "name": "Black with Purple",
+          "hex": "#27272A"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Kick Start Alloy",
+          "exShowroomPrice": 66408,
+          "braking": "IBS Drum"
+        },
+        {
+          "name": "Self Start i3S",
+          "exShowroomPrice": 69968,
+          "braking": "IBS Drum"
+        }
+      ],
+      "specs": {
+        "engineCc": "97.2 cc",
+        "maxPower": "8.02 PS @ 8000 rpm",
+        "mileage": "70 kmpl (ARAI)",
+        "transmission": "4-Speed Manual",
+        "fuelCapacity": "9.6 L",
+        "kerbWeight": "110 kg"
+      },
+      "highlights": [
+        "xSens programmed fuel injection",
+        "Tubeless tyres on Self-Start variants",
+        "2-step adjustable rear suspension",
+        "5-year standard warranty"
+      ]
+    },
+    {
+      "id": "honda-sp-125",
+      "brand": "Honda",
+      "name": "SP 125",
+      "category": "Bike",
+      "tagline": "Sharp executive 125cc motorcycle with digital eco-indicator and LED DC headlamp.",
+      "exShowroomPrice": 87468,
+      "priceVerified": true,
+      "verifiedDate": "12 Dec 2026",
+      "popular": false,
+      "inStock": true,
+      "photos": [],
+      "silhouette": "commuter",
+      "colors": [
+        {
+          "name": "Imperial Red Metallic",
+          "hex": "#DC2626"
+        },
+        {
+          "name": "Matte Marvel Blue",
+          "hex": "#1E3A8A"
+        },
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Drum CBS",
+          "exShowroomPrice": 87468,
+          "braking": "130mm Drum CBS"
+        },
+        {
+          "name": "Disc CBS",
+          "exShowroomPrice": 91468,
+          "braking": "240mm Disc CBS"
+        }
+      ],
+      "specs": {
+        "engineCc": "123.94 cc",
+        "maxPower": "10.87 PS @ 7500 rpm",
+        "mileage": "60 kmpl (ARAI)",
+        "transmission": "5-Speed Manual",
+        "fuelCapacity": "11.2 L",
+        "kerbWeight": "116 kg"
+      },
+      "highlights": [
+        "Real-time mileage & gear position indicator",
+        "Silent ACG starter with engine kill switch",
+        "100mm wide rear tyre grip",
+        "Combi-Brake System with equalizer"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "id": "offer-festive-cashback",
+      "title": "Year-End Showroom Bonus & Zero Processing Fee",
+      "brand": "All Brands",
+      "offerType": "Festive",
+      "discountBadge": "Save up to ₹5,500",
+      "description": "Flat ₹3,000 showroom accessory kit plus zero loan processing fee on instant bank approvals across Honda, TVS, and Hero models.",
+      "validUntil": "31 Dec 2026",
+      "verifiedByShowroom": true,
+      "active": true
+    },
+    {
+      "id": "offer-low-dp-finance",
+      "title": "Low Down Payment Finance from ₹9,999",
+      "brand": "All Brands",
+      "offerType": "Finance",
+      "discountBadge": "8.99% p.a. onwards",
+      "description": "Drive home your scooter or commuter bike with ₹9,999 down payment, Aadhaar + PAN instant eligibility, and 12 to 48 month tenures.",
+      "validUntil": "31 Dec 2026",
+      "verifiedByShowroom": true,
+      "active": true
+    },
+    {
+      "id": "offer-exchange-upgrade",
+      "title": "Old Two-Wheeler Exchange Bonus",
+      "brand": "TVS",
+      "offerType": "Exchange",
+      "discountBadge": "+₹4,000 Exchange Bonus",
+      "description": "Free same-day valuation of your existing bike or scooter at our showroom with instant adjustment toward down payment on Apache or Jupiter.",
+      "validUntil": "31 Dec 2026",
+      "verifiedByShowroom": true,
+      "active": true
+    },
+    {
+      "id": "offer-free-first-year-amc",
+      "title": "Complimentary 1-Year Periodic Service Check",
+      "brand": "Hero",
+      "offerType": "Service",
+      "discountBadge": "3 Free Labour Checks",
+      "description": "Includes 3 free labour inspections, complimentary wash, and 10% savings on genuine spare parts for new Splendor+ XTEC and HF Deluxe deliveries.",
+      "validUntil": "31 Dec 2026",
+      "verifiedByShowroom": true,
+      "active": true
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "enq-mxku9z2f-2ecs2",
+      "type": "On-Road Price",
+      "customerName": "Karan Malhotra",
+      "phone": "9811223344",
+      "email": "",
+      "vehicleId": "honda-activa-6g",
+      "vehicleName": "Honda Activa 6G",
+      "variantName": "H-Smart (Keyless) (Matte Axis Grey)",
+      "message": "Requesting verified on-road quote for Honda Activa 6G H-Smart (Keyless) in Matte Axis Grey.",
+      "status": "New",
+      "createdAt": "2026-12-12T20:00:04.551Z"
+    },
+    {
+      "id": "enq-1001",
+      "type": "On-Road Price",
+      "customerName": "Vikram Mehta",
+      "phone": "9871234560",
+      "email": "vikram.mehta@example.com",
+      "vehicleId": "honda-activa-6g",
+      "vehicleName": "Honda Activa 6G",
+      "variantName": "DLX (LED)",
+      "message": "Please share final on-road Delhi price with standard accessories and zero-dep insurance.",
+      "status": "New",
+      "createdAt": "2026-12-11T10:30:00.000Z"
+    },
+    {
+      "id": "enq-1002",
+      "type": "Finance / EMI",
+      "customerName": "Priya Nair",
+      "phone": "9810567890",
+      "email": "priya.nair@example.com",
+      "vehicleId": "tvs-jupiter-125",
+      "vehicleName": "TVS Jupiter 125",
+      "variantName": "Disc (220mm)",
+      "message": "Looking for 24-month EMI plan with ₹20,000 down payment.",
+      "status": "Contacted",
+      "createdAt": "2026-12-10T15:15:00.000Z"
+    }
+  ],
+  "testRides": [
+    {
+      "id": "tr-mxkubgn2-utz42",
+      "customerName": "Deepak Joshi",
+      "phone": "9876543210",
+      "vehicleId": "honda-activa-6g",
+      "vehicleName": "Activa 6G",
+      "brand": "Honda",
+      "preferredDate": "2026-12-13",
+      "preferredSlot": "11:00 AM – 1:00 PM",
+      "hasLicense": true,
+      "status": "Confirmed",
+      "createdAt": "2026-12-12T20:01:13.982Z"
+    },
+    {
+      "id": "tr-2001",
+      "customerName": "Arjun Kapoor",
+      "phone": "9958112233",
+      "vehicleId": "tvs-apache-rtr-160-4v",
+      "vehicleName": "Apache RTR 160 4V",
+      "brand": "TVS",
+      "preferredDate": "2026-12-14",
+      "preferredSlot": "11:00 AM – 1:00 PM",
+      "hasLicense": true,
+      "status": "Pending",
+      "createdAt": "2026-12-11T14:20:00.000Z"
+    },
+    {
+      "id": "tr-2002",
+      "customerName": "Sneha Verma",
+      "phone": "9818445566",
+      "vehicleId": "honda-activa-6g",
+      "vehicleName": "Activa 6G",
+      "brand": "Honda",
+      "preferredDate": "2026-12-13",
+      "preferredSlot": "4:00 PM – 6:00 PM",
+      "hasLicense": true,
+      "status": "Confirmed",
+      "createdAt": "2026-12-10T09:45:00.000Z"
+    }
+  ]
+}
